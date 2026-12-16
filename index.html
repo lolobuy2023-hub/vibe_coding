@@ -1,0 +1,186 @@
+
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vibe Coding：AI 協作開發應用</title>
+  <style>
+    :root {
+      --ink: #182d39;
+      --muted: #62757f;
+      --brand: #097363;
+      --brand-dark: #075748;
+      --surface: #ffffff;
+      --background: #f4f1e8;
+      --line: #dde5e2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top right, rgba(9, 115, 99, 0.12), transparent 28rem),
+        var(--background);
+    }
+
+    main {
+      width: min(1120px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 5rem 0;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      color: var(--brand);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.75rem);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+    }
+
+    .intro-copy {
+      max-width: 620px;
+      margin: 1.25rem 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      display: flex;
+      min-height: 250px;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 1.75rem;
+      border: 1px solid var(--line);
+      border-top: 6px solid var(--brand);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: 0 12px 32px rgba(24, 45, 57, 0.08);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 38px rgba(24, 45, 57, 0.13);
+    }
+
+    .card-number {
+      display: inline-grid;
+      width: 40px;
+      height: 40px;
+      margin-bottom: 1.25rem;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--surface);
+      background: var(--brand);
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    .card h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.35rem;
+    }
+
+    .card p {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .card a {
+      margin-top: auto;
+      color: var(--brand);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .card a::after {
+      content: " →";
+    }
+
+    .card a:hover,
+    .card a:focus-visible {
+      color: var(--brand-dark);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    @media (max-width: 800px) {
+      main {
+        padding: 3rem 0;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        min-height: 220px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <p class="eyebrow">VIBE CODING CLASS</p>
+      <h1>Vibe Coding：AI 協作開發應用</h1>
+      <p class="intro-copy">透過實作學習 AI 協作開發流程，探索故事配音、午餐訂購與活動音控等應用案例。</p>
+    </header>
+
+    <section class="cards" aria-label="實作案例">
+      <article class="card">
+        <span class="card-number" aria-hidden="true">01</span>
+        <h2>故事配音</h2>
+        <p>播放同一段故事的兩種配樂版本，比較不同氣氛並控制試聽與停止。</p>
+        <a href="./01_story/index.html">開啟案例</a>
+      </article>
+
+      <article class="card">
+        <span class="card-number" aria-hidden="true">02</span>
+        <h2>午餐訂購清單</h2>
+        <p>依據預算與飲食條件篩選餐點，快速模擬選擇適合的午餐。</p>
+        <a href="./02_lunch/index.html">開啟案例</a>
+      </article>
+
+      <article class="card">
+        <span class="card-number" aria-hidden="true">03</span>
+        <h2>活動音控</h2>
+        <p>管理迎賓音樂與掌聲等活動音效，支援切換播放與立即停止。</p>
+        <a href="./03_sound/index.html">開啟案例</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
