@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello,vibe_coding</title>
+    <style >
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+            color: #0a476a;
+            background: #efc015;
+            margin: 0;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #384e02;
+            margin: 1rem 0;
+        }
+        </style>
+    
+</head>
+<body>
+    <h1 id="myh">Welcome~</h1>
+    <hr>
+    <button id="myButton">點我</button>
+
+    <p id="myp">今日限量特餐美味好吃，僅供30份，先到先得，快來搶購！</p>
+    <script>
+        console.log("Hello, World!");
+
+        //
+
+        document.getElementById("myh").addEventListener("click", function() {
+            alert("歡迎光臨 快餐店！");
+        });
+
+      document.getElementById("myh").addEventListener("mouseenter", function() {
+            this.style.color = "#ff0000"; // 滑鼠進入時變紅色
+            this.innerHTML = "快餐店！";
+        });
+              document.getElementById("myh").addEventListener("mouseleave", function() {
+            this.style.color = "#ff0000"; // 滑鼠離開時變紅色
+            this.innerHTML = "歡迎光臨 快餐店！";
+        });
+
+        //建立函數
+        function showMessage() {
+            alert("今日限量特餐已售完，請明日再來！");
+            myp.style.display = "none"; // 隱藏段落
+        }
+
+        //按一下按鈕時，呼叫函數
+        //document.getElementById("myButton").addEventListener("click", showMessage);
+      //按一下按鈕時，呼叫函數
+        document.getElementById("myButton").onclick = showMessage;
+
+
+    </script>   
+
+</body>
+</html>

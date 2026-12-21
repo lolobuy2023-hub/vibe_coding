@@ -59,7 +59,7 @@
 
     <small>課堂虛構菜單，含牛欄位假設包含湯底及調味。實際訂餐請向店家確認成分。</small>
   </main>
-
+//菜單
   <script>
     const menu = [
       { name: "雞肉飯", price: 85, beef: false },
@@ -77,7 +77,7 @@
           && !(get("avoid").checked && d.beef);
       });
     }
-
+//清空餐點
     function refresh() {
       const list = get("list");
       list.replaceChildren();
