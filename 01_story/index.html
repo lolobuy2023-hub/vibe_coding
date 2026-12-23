@@ -46,6 +46,12 @@
     <button id="b">試聽 B</button>
     <button id="stop">停止試聽</button>
 
+    <label for="volume">
+      音量
+      <input id="volume" type="range" min="0" max="100" value="50">
+      <output id="volumeValue" for="volume">50%</output>
+    </label>
+
     <p id="status" role="status">請選擇試聽 A 或 B。</p>
     <audio id="player" preload="auto"></audio>
 
@@ -55,7 +61,18 @@
   <script>
     const player = document.getElementById("player");
     const status = document.getElementById("status");
+    const volume = document.getElementById("volume");
+    const volumeValue = document.getElementById("volumeValue");
     let request = 0;
+
+    function applyVolume() {
+      const percent = Number(volume.value);
+      player.volume = percent / 100;
+      volumeValue.textContent = percent + "%";
+    }
+
+    volume.oninput = applyVolume;
+    applyVolume();
 
     async function playSample(label, file) {
       const current = ++request;
